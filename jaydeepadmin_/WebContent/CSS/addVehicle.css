@@ -1,0 +1,122 @@
+/* ==========================
+   Add Vehicle Form
+========================== */
+
+.vehicle-form
+{
+    width: 500px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+}
+
+.vehicle-form h2
+{
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+}
+
+.vehicle-form label
+{
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+
+.vehicle-form input
+{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.vehicle-form input:focus
+{
+    border-color: #1e3a8a;
+    box-shadow: 0px 0px 8px rgba(30,58,138,0.3);
+}
+
+.vehicle-form button
+{
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vehicle-form button:hover
+{
+    background: #163172;
+}
+
+.success-msg
+{
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.error-msg
+{
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px)
+{
+    .vehicle-form
+    {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .vehicle-form h2
+    {
+        font-size: 22px;
+    }
+
+    .vehicle-form input
+    {
+        font-size: 14px;
+    }
+
+    .vehicle-form button
+    {
+        font-size: 15px;
+    }
+}
+
+.vehicle-form select,
+.vehicle-form input
+{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    box-sizing:border-box;
+}
+

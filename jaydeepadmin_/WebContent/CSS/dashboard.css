@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Main Layout */
+
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    min-height:100vh;
+    background:#222;
+    color:#fff;
+    position:fixed;
+    left:0;
+    top:0;
+    bottom:0;
+}
+
+.logo{
+    text-align:center;
+    padding:30px 20px;
+    border-bottom:1px solid #444;
+}
+
+.logo img{
+    width:80px;
+    height:50px;
+    border-radius:10%;
+    margin-bottom:10px;
+}
+
+.logo h3{
+    color:#ff5722;
+    margin-bottom:5px;
+}
+
+.logo p{
+    color:#ccc;
+    font-size:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.sidebar ul li{
+    margin:8px 15px;
+}
+
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color:#fff;
+    padding:14px 18px;
+    border-radius:8px;
+    transition:.3s;
+    font-size:17px;
+}
+
+.sidebar ul li a:hover{
+    background:#ff5722;
+}
+
+/* Content */
+
+.content{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    padding:30px;
+}
+
+/* Welcome Box */
+
+.welcome{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.welcome h1{
+    color:#222;
+    margin-bottom:10px;
+}
+
+.welcome p{
+    color:#777;
+    font-size:17px;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h2{
+    color:#ff5722;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+    margin-bottom:20px;
+    font-size:17px;
+}
+
+.card a{
+    display:inline-block;
+    text-decoration:none;
+    background:#222;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.card a:hover{
+    background:#ff5722;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .sidebar{
+        width:220px;
+    }
+
+    .content{
+        margin-left:220px;
+        width:calc(100% - 220px);
+    }
+}
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        position:relative;
+        min-height:auto;
+    }
+
+    .content{
+        margin-left:0;
+        width:100%;
+        padding:20px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+}

@@ -1,0 +1,5 @@
+eclipse.preferences.version=1
+encoding//WebContent/addBill.jsp=UTF-8
+encoding//src/com/controller/AddBillServlet.java=UTF-8
+encoding//src/com/controller/DeleteCustomerServlet.java=UTF-8
+encoding//src/com/model/ServiceMasterDao.java=UTF-8

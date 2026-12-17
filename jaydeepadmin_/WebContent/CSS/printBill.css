@@ -1,0 +1,180 @@
+/* ==========================
+   PRINT BILL CSS
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#eef2f7;
+    font-family:"Segoe UI", Arial, sans-serif;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Invoice */
+
+.invoice{
+    width:850px;
+    margin:35px auto;
+    background:#fff;
+    padding:35px 40px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Header */
+
+.header{
+    text-align:center;
+    border-bottom:3px solid #1565C0;
+    padding-bottom:18px;
+    margin-bottom:25px;
+}
+
+.header h1{
+    margin:0;
+    font-size:34px;
+    color:#0D47A1;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.header p{
+    margin-top:8px;
+    font-size:15px;
+    color:#555;
+}
+
+/* Bill Information */
+
+.bill-info{
+    margin-top:20px;
+    background:#f8fbff;
+    border-left:5px solid #1976D2;
+    padding:15px 20px;
+    border-radius:6px;
+}
+
+.bill-info p{
+    margin:8px 0;
+    font-size:15px;
+}
+
+/* ==========================
+   TABLE DESIGN
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+    font-size:15px;
+    background:#fff;
+}
+
+table th{
+    background:#1565C0;
+    color:#fff;
+    padding:14px;
+    text-align:center;
+    border:1px solid #dcdcdc;
+    font-weight:600;
+}
+
+table td{
+    padding:12px;
+    text-align:center;
+    border:1px solid #dcdcdc;
+}
+
+table tr:nth-child(even){
+    background:#f8fbff;
+}
+
+table tr:hover{
+    background:#eef5ff;
+}
+
+/* Total Row */
+
+.total td{
+    background:#E3F2FD;
+    color:#0D47A1;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* Amount Highlight */
+
+.amount{
+    font-weight:bold;
+    color:#2E7D32;
+}
+
+
+/* ==========================
+   BUTTON DESIGN
+========================== */
+
+.buttonBox{
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+.printBtn,
+.downloadBtn{
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.printBtn{
+    background: #1565C0;
+    color: white;
+}
+
+.printBtn:hover{
+    background: #0D47A1;
+}
+
+.downloadBtn{
+    background: #2E7D32;
+    color: white;
+}
+
+.downloadBtn:hover{
+    background: #1B5E20;
+}
+
+
+/* ==========================
+   PRINT SETTINGS
+========================== */
+
+@media print{
+
+    body{
+        background: white;
+    }
+
+    .invoice{
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .buttonBox{
+        display: none;
+    }
+}

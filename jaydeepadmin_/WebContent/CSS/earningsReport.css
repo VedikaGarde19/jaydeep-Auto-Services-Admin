@@ -1,0 +1,88 @@
+/* ================= Dashboard ================= */
+
+.dashboard{
+    margin-top:25px;
+}
+
+/* ================= Cards ================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+    margin-bottom:35px;
+}
+
+.card{
+    background:#ffffff;
+    border-radius:16px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    transition:.3s;
+    border-top:5px solid #ff5722;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+}
+
+.card h3{
+    color:#555;
+    font-size:20px;
+    margin-bottom:18px;
+}
+
+.card h1{
+    color:#0d47a1;
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.total-card{
+    border-top:5px solid #4CAF50;
+}
+
+.total-card h1{
+    color:#4CAF50;
+}
+
+/* ================= Graph ================= */
+
+.graph-box{
+    background:#ffffff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.graph-box h2{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+#earningsChart{
+    width:100% !important;
+    height:420px !important;
+}
+
+/* ================= Responsive ================= */
+
+@media(max-width:768px){
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.graph-box{
+    padding:20px;
+}
+
+#earningsChart{
+    height:300px !important;
+}
+
+}

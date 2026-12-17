@@ -1,0 +1,139 @@
+/* ===========================
+   VIEW BILL PAGE
+=========================== */
+
+.module{
+    background:#fff;
+    padding:25px;
+    margin-top:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.module h2{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.billTable{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+.billTable th{
+    background:#2563eb;
+    color:#fff;
+    padding:12px;
+    text-align:center;
+}
+
+.billTable td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+.billTable tr:nth-child(even){
+    background:#f8f9fa;
+}
+
+.billTable tr:hover{
+    background:#eef4ff;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.printBtn,
+.editBtn,
+.deleteBtn{
+
+    text-decoration:none;
+    color:#fff;
+    padding:7px 14px;
+    border-radius:5px;
+    margin:2px;
+    display:inline-block;
+    font-size:14px;
+}
+
+.printBtn{
+    background:#16a34a;
+}
+
+.printBtn:hover{
+    background:#15803d;
+}
+
+.editBtn{
+    background:#f59e0b;
+}
+
+.editBtn:hover{
+    background:#d97706;
+}
+
+.deleteBtn{
+    background:#dc2626;
+}
+
+.deleteBtn:hover{
+    background:#b91c1c;
+}
+
+.table-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.table-header h2{
+    color:#1f3c88;
+    font-size:28px;
+    margin:0;
+}
+
+.add-btn{
+    background:#198754;
+    color:#fff;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.add-btn:hover{
+    background:#157347;
+}
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .billTable{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    .printBtn,
+    .editBtn,
+    .deleteBtn{
+
+        width:80px;
+        margin:3px;
+    }
+
+}
